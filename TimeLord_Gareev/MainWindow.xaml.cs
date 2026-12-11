@@ -33,7 +33,7 @@ namespace TimeLord_Gareev
         {
             if (_page == pages.stopwatch)
             {
-                frame.Navigate(new Pages.Stopwatch());  
+                frame.Navigate(new Pages.Stopwatch());
             }
         }
     }
